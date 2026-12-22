@@ -2,7 +2,7 @@
   "name": "paper-finder",
   "private": true,
   "version": "1.0.0",
-  "homepage": "https://idosarih10.github.io/paper-finder",
+  "homepage": "https://idosarig10.github.io/paper-finder",
   "type": "module",
   "scripts": {
     "start": "vite",
@@ -32,6 +32,7 @@
     "@types/react-dom": "^19.0.3",
     "gh-pages": "^6.3.0",
     "rollup-plugin-analyzer": "^4.0.0",
-    "sass-embedded": "^1.83.4"
+    "sass-embedded": "^1.83.4",
+    "typescript": "^5.9.3"
   }
 }
